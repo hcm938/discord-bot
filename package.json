@@ -1,0 +1,18 @@
+{
+  "name": "discord-bot-user-game",
+  "version": "1.0.0",
+  "description": "Bot Discord avec commande user game pour profils Roblox, Warframe et Fortnite",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
